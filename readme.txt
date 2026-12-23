@@ -4,7 +4,7 @@ Tags: posts, products, nav-menu, carousel, tabs
 Requires at least: 6.8
 Tested up to: 6.9.4
 Requires PHP: 7.4
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -66,6 +66,13 @@ All of our online documentation can be found on [our documentation site](https:/
 
 
 == Changelog ==
+
+= 1.2.4 - 2026-12-23 =
+* Security - Check permissions before loading non-public documents and verify requests for templates and portfolio images.
+* Security - Sanitize registration fields and validate job filter callbacks.
+* Compatibility - Improve support for PHP 8.4, WordPress 7.2 and Elementor.
+* Fix - Prevent an array offset warning when a WooCommerce product image is unavailable.
+* Fix - Prevent carousel thumbnail warnings on legacy Elementor sections and portfolio warnings when saving revisions.
 
 = 1.2.3 - 2026-03-17 =
 * Feature : WooCommerce 10.6.1 compatibility
